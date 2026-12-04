@@ -22,55 +22,55 @@
   <section>
     <prefix>Section</prefix>
     <num>1</num>
-    <codify:replace path="VI|heading" codified:doc="City of Baltimore, Md., Charter" codified:path="VI" codified:citation="Article VI" codified:display="Amend">
+    <codify:replace path="VI|heading" codified:doc="City of Baltimore, Md., Charter" codified:path="VI">
       <heading>Budget and Board of Estimates</heading>
     </codify:replace>
   </section>
   <section>
     <prefix>Section</prefix>
     <num>2</num>
-    <codify:replace path="III|§15|(e)|(2)" codified:doc="City of Baltimore, Md., Charter" codified:path="III|§15|(e)|(2)" codified:citation="Article III, § 15" codified:display="Amend">
+    <codify:replace path="III|§15|(e)|(2)" codified:doc="City of Baltimore, Md., Charter" codified:path="III|§15|(e)|(2)">
       <para>
         <num>(2)</num>
         <text>The Mayor shall annually include in the Ordinance of Estimates submitted to the City Council an amount sufficient to fund the General Counsel’s compensation and necessary expenses.</text>
       </para>
     </codify:replace>
-    <codify:create-sub-container path="VI" prefix-value="Part" num-value="I" heading-value="Budget" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos" codified:citation="Article VI, § 1" codified:display="New"/>
-    <codify:remove path="VI|§2" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos" codified:citation="Article VI, § 1" codified:display="Remove"/>
-    <codify:remove path="VI|§4" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos" codified:citation="Article VI, § 1" codified:display="Remove"/>
-    <codify:recodify-section path="VI|§5" num-value="2" after="§1" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§2" codified:citation="Article VI, § 2" codified:display="Note"/>
-    <codify:recodify-section path="VI|§7" num-value="4" after="§3" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§4" codified:citation="Article VI, § 4" codified:display="Note"/>
-    <codify:recodify-section path="VI|§8" num-value="5" after="§4" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§5" codified:citation="Article VI, § 5" codified:display="Note"/>
-    <codify:recodify-section path="VI|§10" num-value="7" after="§6" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§7" codified:citation="Article VI, § 7" codified:display="Note"/>
-    <codify:recodify-section path="VI|§11" num-value="8" after="§7" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§8" codified:citation="Article VI, § 8" codified:display="Note"/>
-    <codify:remove path="VI|§10" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos" codified:citation="Article VI, § 1" codified:display="Remove"/>
-    <codify:remove path="VI|§11" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos" codified:citation="Article VI, § 1" codified:display="Remove"/>
-    <codify:insert path="VI" after="I" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|II" codified:citation="Article VI, Part II" codified:display="New">
+    <codify:create-sub-container path="VI" prefix-value="Part" num-value="I" heading-value="Budget" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:remove path="VI|§2" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:remove path="VI|§4" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§5" num-value="2" after="§1" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§2"/>
+    <codify:recodify-section path="VI|§7" num-value="4" after="§3" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§4"/>
+    <codify:recodify-section path="VI|§8" num-value="5" after="§4" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§5"/>
+    <codify:recodify-section path="VI|§10" num-value="7" after="§6" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§7"/>
+    <codify:recodify-section path="VI|§11" num-value="8" after="§7" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§8"/>
+    <codify:remove path="VI|§10" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:remove path="VI|§11" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:insert path="VI" after="I" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|II">
       <container>
         <prefix>Part</prefix>
         <num>II</num>
         <heading>Board of Estimates</heading>
       </container>
     </codify:insert>
-    <codify:recodify-section path="VI|§1" num-value="10" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§10" codified:citation="Article VI, § 10" codified:display="Note"/>
-    <codify:recodify-section path="VI|§3" num-value="1" before="§2" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1" codified:citation="Article VI, § 1" codified:display="Note"/>
-    <codify:recodify-section path="VI|§6" num-value="3" after="§2" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§3" codified:citation="Article VI, § 3" codified:display="Note"/>
-    <codify:recodify-section path="VI|§9" num-value="6" after="§5" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§6" codified:citation="Article VI, § 6" codified:display="Note"/>
-    <codify:recodify-section path="VI|§18" num-value="9" after="§8" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§9" codified:citation="Article VI, § 9" codified:display="Note"/>
-    <codify:remove path="VI|§18" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos" codified:citation="Article VI, § 1" codified:display="Remove"/>
-    <codify:recodify-section path="VI|§12" num-value="12" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§12" codified:citation="Article VI, § 12" codified:display="Note"/>
-    <codify:remove path="VI|I|§12" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos" codified:citation="Article VI, § 1" codified:display="Remove"/>
-    <codify:recodify-section path="VI|§13" num-value="13" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§13" codified:citation="Article VI, § 13" codified:display="Note"/>
-    <codify:remove path="VI|I|§13" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos" codified:citation="Article VI, § 1" codified:display="Remove"/>
-    <codify:recodify-section path="VI|§14" num-value="14" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§14" codified:citation="Article VI, § 14" codified:display="Note"/>
-    <codify:remove path="VI|I|§14" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos" codified:citation="Article VI, § 1" codified:display="Remove"/>
-    <codify:recodify-section path="VI|§15" num-value="15" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§15" codified:citation="Article VI, § 15" codified:display="Note"/>
-    <codify:remove path="VI|I|§15" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos" codified:citation="Article VI, § 1" codified:display="Remove"/>
-    <codify:recodify-section path="VI|§16" num-value="16" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§16" codified:citation="Article VI, § 16" codified:display="Note"/>
-    <codify:remove path="VI|I|§16" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos" codified:citation="Article VI, § 1" codified:display="Remove"/>
-    <codify:recodify-section path="VI|§17" num-value="17" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§17" codified:citation="Article VI, § 17" codified:display="Note"/>
-    <codify:remove path="VI|I|§17" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos" codified:citation="Article VI, § 1" codified:display="Remove"/>
-    <codify:insert path="VI|II" after="§10" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§11" codified:citation="Article VI, § 11" codified:display="New">
+    <codify:recodify-section path="VI|§1" num-value="10" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§10"/>
+    <codify:recodify-section path="VI|§3" num-value="1" before="§2" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1"/>
+    <codify:recodify-section path="VI|§6" num-value="3" after="§2" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§3"/>
+    <codify:recodify-section path="VI|§9" num-value="6" after="§5" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§6"/>
+    <codify:recodify-section path="VI|§18" num-value="9" after="§8" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§9"/>
+    <codify:remove path="VI|§18" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§12" num-value="12" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§12"/>
+    <codify:remove path="VI|I|§12" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§13" num-value="13" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§13"/>
+    <codify:remove path="VI|I|§13" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§14" num-value="14" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§14"/>
+    <codify:remove path="VI|I|§14" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§15" num-value="15" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§15"/>
+    <codify:remove path="VI|I|§15" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§16" num-value="16" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§16"/>
+    <codify:remove path="VI|I|§16" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§17" num-value="17" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§17"/>
+    <codify:remove path="VI|I|§17" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:insert path="VI|II" after="§10" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§11">
       <section>
         <prefix>§</prefix>
         <num>11</num>
@@ -103,7 +103,7 @@
         </para>
       </section>
     </codify:insert>
-    <codify:replace path="VI|§1" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1" codified:citation="Article VI, § 1" codified:display="Amend">
+    <codify:replace path="VI|§1" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1">
       <section>
         <prefix>§</prefix>
         <num>1</num>
@@ -137,7 +137,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="VI|§2" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§2" codified:citation="Article VI, § 2" codified:display="Amend">
+    <codify:replace path="VI|§2" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§2">
       <section>
         <prefix>§</prefix>
         <num>2</num>
@@ -167,7 +167,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="VI|§3" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§3" codified:citation="Article VI, § 3" codified:display="Amend">
+    <codify:replace path="VI|§3" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§3">
       <section>
         <prefix>§</prefix>
         <num>3</num>
@@ -285,7 +285,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="VI|§4" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§4" codified:citation="Article VI, § 4" codified:display="Amend">
+    <codify:replace path="VI|§4" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§4">
       <section>
         <prefix>§</prefix>
         <num>4</num>
@@ -391,7 +391,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="VI|§5" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§5" codified:citation="Article VI, § 5" codified:display="Amend">
+    <codify:replace path="VI|§5" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§5">
       <section>
         <prefix>§</prefix>
         <num>5</num>
@@ -435,7 +435,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="VI|§6" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§6" codified:citation="Article VI, § 6" codified:display="Amend">
+    <codify:replace path="VI|§6" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§6">
       <section>
         <prefix>§</prefix>
         <num>6</num>
@@ -494,7 +494,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="VI|§7" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§7" codified:citation="Article VI, § 7" codified:display="Amend">
+    <codify:replace path="VI|§7" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§7">
       <section>
         <prefix>§</prefix>
         <num>7</num>
@@ -559,7 +559,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="VI|§8" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§8" codified:citation="Article VI, § 8" codified:display="Amend">
+    <codify:replace path="VI|§8" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§8">
       <section>
         <prefix>§</prefix>
         <num>8</num>
@@ -665,7 +665,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="VI|§9" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§9" codified:citation="Article VI, § 9" codified:display="Amend">
+    <codify:replace path="VI|§9" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§9">
       <section>
         <prefix>§</prefix>
         <num>9</num>
@@ -727,7 +727,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="VII|§8" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§8" codified:citation="Article VII, § 8" codified:display="Amend">
+    <codify:replace path="VII|§8" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§8">
       <section>
         <prefix>§</prefix>
         <num>8</num>
@@ -735,7 +735,7 @@
         <text>The Department shall prepare the preliminary operating budget for the consideration of the Mayor, shall make reports and recommendations on the capital budget and capital improvement program, and shall otherwise participate in the making of the proposed Ordinance of Estimates.</text>
       </section>
     </codify:replace>
-    <codify:replace path="VII|§9" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§9" codified:citation="Article VII, § 9" codified:display="Amend">
+    <codify:replace path="VII|§9" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§9">
       <section>
         <prefix>§</prefix>
         <num>9</num>
@@ -743,7 +743,7 @@
         <text>The Director shall implement the Ordinance of Estimates.  In the interest of economy and efficiency, the Director shall survey the administration and organization of municipal agencies to support the Director’s recommendations to the Mayor on the budget requests of the agencies and the Director’s reports to the Mayor on measures which might be taken to improve the organization and administration of City government.</text>
       </section>
     </codify:replace>
-    <codify:replace path="VII|§53|(g)" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§53|(g)" codified:citation="Article VII, § 53" codified:display="Amend">
+    <codify:replace path="VII|§53|(g)" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§53|(g)">
       <para>
         <num>(g)</num>
         <heading>Decision – Implementation.</heading>
@@ -752,13 +752,13 @@
         <text>With respect to salaries and wage scales, the amounts determined by the final decision of the Board of Arbitration shall be included in the proposed Ordinance of Estimates in accordance with <cite doc="City of Baltimore, Md., Charter" path="VI|§2|(a)">Article VI, Section 2(a)</cite>, shall not be reduced by the City Council in accordance with <cite doc="City of Baltimore, Md., Charter" path="VI|§4|(a)">Article VI, Section 4(a)</cite>, and shall be adopted by the Board of Estimates as the salary and wage scales for employees of the Fire Department.</text>
       </para>
     </codify:replace>
-    <codify:replace path="VII|§72|(j)" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§72|(j)" codified:citation="Article VII, § 72" codified:display="Amend">
+    <codify:replace path="VII|§72|(j)" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§72|(j)">
       <para>
         <num>(j)</num>
         <text>shall submit for the consideration of the Mayor a recommended capital budget for inclusion in the Ordinance of Estimates, a recommended long-range capital improvement program, and a report explaining both, all of which shall be made public.</text>
       </para>
     </codify:replace>
-    <codify:replace path="X|§5|(c)" codified:doc="City of Baltimore, Md., Charter" codified:path="X|§5|(c)" codified:citation="Article X, § 5" codified:display="Amend">
+    <codify:replace path="X|§5|(c)" codified:doc="City of Baltimore, Md., Charter" codified:path="X|§5|(c)">
       <para>
         <num>(c)</num>
         <heading>Submission.</heading>
@@ -772,23 +772,23 @@
         </para>
       </para>
     </codify:replace>
-    <codify:annotation doc="City of Baltimore, Md., Charter" delay="50" path="VI|§2" type="Editor's Notes" codify:applicability="2026-12-03" history="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§2" codified:citation="Article VI, § 2" codified:display="Note">Res. 26-04 repealed former § 2 {“Powers and duties”} of this Article and renumbered former § 5 as this § 2. Section 3 of that Resolution delays each repeal until the next General Election (November 7, 2028), or until the passage of an ordinance or promulgation of a regulation governing the subject matter, whichever is sooner. This edition omits former § 2 as of December 3, 2026, because this section takes its number, and new <cite doc="City of Baltimore, Md., Charter" path="VI|§11">§ 11</cite> {“Powers and duties”} covers its subject.</codify:annotation>
-    <codify:annotation doc="City of Baltimore, Md., Charter" delay="50" path="VI|§4" type="Editor's Notes" codify:applicability="2026-12-03" history="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§4" codified:citation="Article VI, § 4" codified:display="Note">Res. 26-04 repealed former § 4 {“Assistance from Finance Director and Planning Commission”} of this Article and renumbered former § 7 as this § 4. Section 3 of that Resolution delays each repeal until the next General Election (November 7, 2028), or until the passage of an ordinance or promulgation of a regulation governing the subject matter, whichever is sooner. This edition omits former § 4 as of December 3, 2026, because this section takes its number.</codify:annotation>
+    <codify:annotation doc="City of Baltimore, Md., Charter" delay="50" path="VI|§2" type="Editor's Notes" codify:applicability="2026-12-03" history="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§2">Res. 26-04 repealed former § 2 {“Powers and duties”} of this Article and renumbered former § 5 as this § 2. Section 3 of that Resolution delays each repeal until the next General Election (November 7, 2028), or until the passage of an ordinance or promulgation of a regulation governing the subject matter, whichever is sooner. This edition omits former § 2 as of December 3, 2026, because this section takes its number, and new <cite doc="City of Baltimore, Md., Charter" path="VI|§11">§ 11</cite> {“Powers and duties”} covers its subject.</codify:annotation>
+    <codify:annotation doc="City of Baltimore, Md., Charter" delay="50" path="VI|§4" type="Editor's Notes" codify:applicability="2026-12-03" history="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§4">Res. 26-04 repealed former § 4 {“Assistance from Finance Director and Planning Commission”} of this Article and renumbered former § 7 as this § 4. Section 3 of that Resolution delays each repeal until the next General Election (November 7, 2028), or until the passage of an ordinance or promulgation of a regulation governing the subject matter, whichever is sooner. This edition omits former § 4 as of December 3, 2026, because this section takes its number.</codify:annotation>
   </section>
   <section codify:applicability="2028-11-07">
     <prefix>Section</prefix>
     <num>3</num>
-    <codify:repeal path="VI|II|§12" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§12" codified:citation="Article VI, § 12" codified:display="Repeal"/>
-    <codify:repeal path="VI|II|§13" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§13" codified:citation="Article VI, § 13" codified:display="Repeal"/>
-    <codify:repeal path="VI|II|§14" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§14" codified:citation="Article VI, § 14" codified:display="Repeal"/>
-    <codify:repeal path="VI|II|§15" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§15" codified:citation="Article VI, § 15" codified:display="Repeal"/>
-    <codify:repeal path="VI|II|§16" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§16" codified:citation="Article VI, § 16" codified:display="Repeal"/>
-    <codify:repeal path="VI|II|§17" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§17" codified:citation="Article VI, § 17" codified:display="Repeal"/>
+    <codify:repeal path="VI|II|§12" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§12"/>
+    <codify:repeal path="VI|II|§13" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§13"/>
+    <codify:repeal path="VI|II|§14" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§14"/>
+    <codify:repeal path="VI|II|§15" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§15"/>
+    <codify:repeal path="VI|II|§16" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§16"/>
+    <codify:repeal path="VI|II|§17" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§17"/>
   </section>
   <section codify:applicability="2028-12-05">
     <prefix>Section</prefix>
     <num>4</num>
-    <codify:replace path="IV|§5" codified:doc="City of Baltimore, Md., Charter" codified:path="IV|§5" codified:citation="Article IV, § 5" codified:display="Amend">
+    <codify:replace path="IV|§5" codified:doc="City of Baltimore, Md., Charter" codified:path="IV|§5">
       <section>
         <prefix>§</prefix>
         <num>5</num>
