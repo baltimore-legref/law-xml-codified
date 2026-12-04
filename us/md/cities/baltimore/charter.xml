@@ -4,8 +4,8 @@
   <meta>
     <effective>0001-01-01</effective>
     <publisher>Department of Legislative Reference</publisher>
-    <recency through="2026-12-03">
-      <doc id="City of Balt., Md., Res. 26-05" type="resolution"/>
+    <recency through="2029-01-01">
+      <doc id="City of Balt., Md., Res. 26-07" type="resolution"/>
     </recency>
   </meta>
   <annotations>
@@ -9217,22 +9217,16 @@
         <para>
           <num>(a)</num>
           <heading>Establishment or abolishment.</heading>
-          <para>
-            <num>(1)</num>
-            <text>With the approval of the Board of Estimates, the City Administrator may establish and abolish bureaus and divisions within that <em>{any municipal} </em>department, commission, or board <em>{(except as otherwise provided for the Department of Public Works)}</em>.</text>
-          </para>
-          <para>
-            <num>(2)</num>
-            <text>Bureaus in the Department of Public Works shall be established or abolished from time to time by an ordinance which shall have been recommended to the City Council by the Board of Estimates and shall have been duly passed by the City Council by a majority vote of its members and shall have been approved by the Mayor.</text>
-          </para>
+          <text>With the approval of the Board of Estimates, the City Administrator may establish and abolish bureaus and divisions within any municipal agency.</text>
         </para>
         <para>
           <num>(b)</num>
           <heading>Allocation of powers and duties.</heading>
-          <text>Subject to the authority of the Board of Estimates, the City Administrator or the head of any department, commission, or board may assign among the bureaus or divisions in that department, commission, or board, duties and powers of that department, commission, or board.  A board or commission may act under this subsection only by the majority vote of its membership.</text>
+          <text>Subject to the authority of the Board of Estimates, the City Administrator or the head of any municipal agency may assign among the bureaus or divisions in that municipal agency, duties and powers of that municipal agency.  A board or commission may act under this subsection only by the majority vote of its membership.</text>
         </para>
         <annotations>
           <annotation type="History">Res. 20-026, ratified Nov. 3, 2020, eff. July 1, 2021</annotation>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§3" type="History"/>
         </annotations>
       </section>
       <section>
@@ -9732,7 +9726,17 @@
         <num>27</num>
         <heading>Department of Public Works: Established.</heading>
         <text>There is a Department of Public Works, the head of which shall be the Director of Public Works.</text>
-        <annotations/>
+        <annotations>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§32" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§33" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§34" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§36" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§37" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|38to40" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§41" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§42" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|43to46" type="History"/>
+        </annotations>
       </section>
       <section>
         <prefix>§</prefix>
@@ -9754,7 +9758,17 @@
           <heading>Salary.</heading>
           <text>The Director’s salary shall be set in the Ordinance of Estimates.</text>
         </para>
-        <annotations/>
+        <annotations>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§32" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§33" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§34" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§36" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§37" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|38to40" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§41" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§42" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|43to46" type="History"/>
+        </annotations>
       </section>
       <section>
         <prefix>§</prefix>
@@ -9763,14 +9777,25 @@
         <para>
           <num>(a)</num>
           <heading>Deputy; Other employees.</heading>
-          <text>The Director shall appoint a Deputy Director pursuant to <cite path="VII|§29">this section</cite> and such employees as provided in the Ordinance of Estimates, provided, however, that bureau heads in the Department of Public Works shall be appointed by the Mayor in the manner prescribed in <cite path="IV|§6">Section 6 of Article IV</cite> and shall hold their offices as therein provided.</text>
+          <text>The Director shall appoint a Deputy Director pursuant to <cite path="VII|§29">this section</cite> and such employees as provided in the Ordinance of Estimates.</text>
         </para>
         <para>
           <num>(b)</num>
           <heading>Deputy as Acting Director.</heading>
           <text>Whenever a vacancy shall occur in the office of Director or whenever the Director shall be incapacitated or otherwise unavailable for duty for any cause, the Deputy Director shall be the Acting Director, until the Director is again available for duty or the vacancy is filled.</text>
         </para>
-        <annotations/>
+        <annotations>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§32" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§33" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§34" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§36" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§37" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|38to40" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§41" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§42" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|43to46" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§29|(a)" type="History"/>
+        </annotations>
       </section>
       <section>
         <prefix>§</prefix>
@@ -9779,6 +9804,15 @@
         <text>The Director shall supervise all public works in Baltimore City or elsewhere, made by or for the City or any municipal agency, that relate to the Department’s powers under this Charter.  All plans and specifications for these public works, including those involving engineering questions, shall be submitted to the Director for approval.</text>
         <annotations>
           <annotation type="History">Res. 08-003, ratified Nov. 4, 2008</annotation>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§32" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§33" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§34" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§36" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§37" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|38to40" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§41" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§42" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|43to46" type="History"/>
         </annotations>
       </section>
       <section>
@@ -9788,59 +9822,58 @@
         <text>Unless otherwise provided by this Charter, the Department has charge of the construction, demolition, alteration, operation and maintenance of all public works that relate to the Department’s powers under this Charter.</text>
         <annotations>
           <annotation type="History">Res. 08-003, ratified Nov. 4, 2008</annotation>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§32" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§33" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§34" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§36" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§37" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|38to40" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§41" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§42" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|43to46" type="History"/>
         </annotations>
       </section>
       <section>
         <prefix>§</prefix>
         <num>32</num>
-        <reason>Repealed by Res. 08-003, ratified Nov. 4, 2008.</reason>
-        <annotations/>
+        <heading>Department of Public Works: Resource management.</heading>
+        <text>The Department shall be responsible for cleaning the streets and for the collection, disposal and recycling of garbage, ashes, refuse, trash, and other waste matter, except as otherwise provided by law.</text>
+        <annotations>
+          <annotation type="Prior Codifications">Article VII, § 35</annotation>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§32" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§33" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§34" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§36" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§37" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|38to40" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§41" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§42" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|43to46" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§35" type="History"/>
+        </annotations>
       </section>
       <section>
         <prefix>§</prefix>
         <num>33</num>
-        <heading>Department of Public Works: Water supply.</heading>
-        <text>The Department shall have charge of the water supply of the City and of all the properties, reservoirs, streams, pumping and filtration stations, pipes, apparatus and equipment appurtenant thereto and shall exercise all the powers and perform all the duties connected with the operation thereof and the supplying of water to the City.</text>
-        <annotations/>
-      </section>
-      <section>
-        <prefix>§</prefix>
-        <num>34</num>
-        <heading>Department of Public Works: Sewage.</heading>
-        <text>The Department shall have charge of the construction, operation and maintenance of all drains, sewers, and sewage disposal facilities, of the inspection or supervision of sewer or drain construction and repair work, and of waste disposal.</text>
-        <annotations/>
-      </section>
-      <section>
-        <prefix>§</prefix>
-        <num>35</num>
-        <heading>Department of Public Works: Street cleaning.</heading>
-        <text>The Department shall be responsible for cleaning the streets and for the collection, disposal and recycling of garbage, ashes, refuse, trash, and other waste matter, except as otherwise provided by law.</text>
-        <annotations/>
-      </section>
-      <section>
-        <prefix>§</prefix>
-        <num>36</num>
-        <reason>Repealed by Res. 08-003, ratified Nov. 4, 2008.</reason>
-        <annotations/>
-      </section>
-      <section>
-        <prefix>§</prefix>
-        <num>37</num>
         <heading>Department of Public Works: Testing.</heading>
         <text>At the request of a municipal agency, the Department shall test materials and supplies purchased or used by the agency.</text>
         <annotations>
           <annotation type="History">Res. 08-003, ratified Nov. 4, 2008</annotation>
+          <annotation type="Prior Codifications">Article VII, § 37</annotation>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§32" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§33" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§34" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§36" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§37" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|38to40" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§41" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§42" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|43to46" type="History"/>
         </annotations>
-      </section>
-      <section name="38to40">
-        <prefix>§</prefix>
-        <num>38 to 40</num>
-        <reason>Repealed by Res. 08-003, ratified Nov. 4, 2008.</reason>
-        <annotations/>
       </section>
       <section>
         <prefix>§</prefix>
-        <num>41</num>
+        <num>34</num>
         <heading>Department of Public Works: Correcting physical obstruction.</heading>
         <para>
           <num>(a)</num>
@@ -9854,11 +9887,21 @@
         </para>
         <annotations>
           <annotation type="History">Res. 08-003, ratified Nov. 4, 2008</annotation>
+          <annotation type="Prior Codifications">Article VII, § 41</annotation>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§32" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§33" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§34" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§36" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§37" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|38to40" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§41" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§42" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|43to46" type="History"/>
         </annotations>
       </section>
       <section>
         <prefix>§</prefix>
-        <num>42</num>
+        <num>35</num>
         <heading>Department of Public Works: Assistance to other agencies.</heading>
         <text>On the request of the head of a municipal agency, the Director shall:</text>
         <para>
@@ -9871,14 +9914,44 @@
         </para>
         <annotations>
           <annotation type="History">Res. 08-003, ratified Nov. 4, 2008</annotation>
+          <annotation type="Prior Codifications">Article VII, § 42</annotation>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§32" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§33" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§34" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§36" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§37" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|38to40" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§41" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§42" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|43to46" type="History"/>
         </annotations>
       </section>
-      <section name="43to46">
-        <prefix>§</prefix>
-        <num>43 to 46</num>
-        <reason>Repealed by Res. 08-003, ratified Nov. 4, 2008.</reason>
-        <annotations/>
+      <section name="36to46">
+        <prefix>§§</prefix>
+        <num>36 to 46</num>
+        <reason>Reserved</reason>
+        <annotations>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§32" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§33" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§34" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§36" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§37" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|38to40" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§41" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§42" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|43to46" type="History"/>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works" type="History"/>
+        </annotations>
       </section>
+      <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§32" type="History"/>
+      <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§33" type="History"/>
+      <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§34" type="History"/>
+      <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§36" type="History"/>
+      <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§37" type="History"/>
+      <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|38to40" type="History"/>
+      <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§41" type="History"/>
+      <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|§42" type="History"/>
+      <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII|department-of-public-works|43to46" type="History"/>
     </container>
     <container name="fire-department">
       <heading>Fire Department</heading>
@@ -12609,6 +12682,155 @@
           <annotation app="2024-11-05" doc="City of Balt., Md., Res. 24-310" eff="2024-11-05" path="§1" target-path="VII|baltimore-city-police-department" type="History"/>
         </annotations>
       </section>
+    </container>
+    <container name="department-of-water-and-wastewater">
+      <heading>Department of Water and Wastewater</heading>
+      <section>
+        <prefix>§</prefix>
+        <num>148</num>
+        <heading>Department of Water and Wastewater: Established.</heading>
+        <text>There is a Department of Water and Wastewater, the head of which shall be the Director of Water and Wastewater.</text>
+        <annotations>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <prefix>§</prefix>
+        <num>149</num>
+        <heading>Director of Water and Wastewater.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>Duties; Qualifications.</heading>
+          <para>
+            <num>(1)</num>
+            <text>The Director shall supervise and direct the Department.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>The Director shall have substantial administrative experience in the construction and maintenance of public utilities and in the delivery of related public services.</text>
+          </para>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Appointment; Term.</heading>
+          <text>The Director shall be appointed, must be confirmed, and shall serve, pursuant to <cite path="IV|§6">Article IV, Section 6</cite>.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>Salary.</heading>
+          <text>The Director’s salary shall be set in the Ordinance of Estimates.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <heading>Employees.</heading>
+          <text>The Director may appoint the employees provided for in the Ordinance of Estimates.</text>
+        </para>
+        <annotations>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <prefix>§</prefix>
+        <num>150</num>
+        <heading>Powers and duties of Department.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>In general.</heading>
+          <text>Notwithstanding anything to the contrary in this Charter, the Department has the powers and duties contained in this subsection.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Water supply.</heading>
+          <text>The Department shall have charge of the water supply of the City and of all the properties, reservoirs, streams, pumping and filtration stations, pipes, apparatus and equipment appurtenant thereto and perform all the duties connected with the construction, operation, and maintenance thereof and the supplying of water to the City.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>Wastewater.</heading>
+          <text>The Department shall have charge of the construction, operation and maintenance of all drains, sewers, and sewage disposal facilities, of the inspection or supervision of sewer construction and repair work, and of waste disposal.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <heading>Consumption and use charges.</heading>
+          <text>The Department shall operate, maintain, and control a system to make charges for:</text>
+          <para>
+            <num>(1)</num>
+            <text>the consumption or use of the City’s water supply; and</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>the use of the City’s sewers and wastewater treatment facilities.</text>
+          </para>
+        </para>
+        <para>
+          <num>(e)</num>
+          <heading>Enforcement.</heading>
+          <para>
+            <num>(1)</num>
+            <heading>Protection of the City’s water supply.</heading>
+            <text>The Police Commissioner may appoint police officers for the protection of the City’s water supply within or without the City limits.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <heading>Non-payment.</heading>
+            <text>The Director may take certain actions because of the nonpayment of any fee or charge for water supplied or for work done in connection with the furnishing of such water or the disposal of wastewater until such unpaid fee or charge is fully paid, including:</text>
+            <para>
+              <num>(i)</num>
+              <text>turning off and discontinuing the supply of water furnished by the Mayor and City Council of Baltimore to any person or property located in or outside the City of Baltimore; and</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>establishing means and methods for alternative payments.</text>
+            </para>
+          </para>
+        </para>
+        <para>
+          <num>(f)</num>
+          <heading>Additional powers and duties.</heading>
+          <text>The Department has the additional powers and duties as are prescribed by law.</text>
+        </para>
+        <annotations>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <prefix>§</prefix>
+        <num>151</num>
+        <heading>Construction, maintenance, and repair.</heading>
+        <para>
+          <num>(1)</num>
+          <text>The Director shall supervise all public works in Baltimore City or elsewhere, made by or for the City or any municipal agency, that relate to the Department’s powers and duties under this Charter.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Unless otherwise provided by this Charter, the Department has charge of the construction, demolition, alteration, operation, and maintenance of all public works that relate to the Department’s powers under this Charter.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>All plans and specifications for these public works, including those involving engineering questions, shall be submitted to the Director for approval.</text>
+        </para>
+        <annotations>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <prefix>§</prefix>
+        <num>152</num>
+        <heading>Correcting physical obstruction.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>Correction required.</heading>
+          <text>Any person who has in, over, or under a public street in Baltimore City, any building, structure, conduit, drain, main, pipe, track, work, or other physical obstruction that blocks or impedes the work of the Department shall, on reasonable notice from the Department, promptly shift, adjust, or remove it, at that person’s expense, to fully meet the exigencies described in the notice.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Condemnation.</heading>
+          <text>The City is empowered, when the exigencies of the Department’s work require, to secure the condemnation of the physical obstruction as provided in <cite path="II">Article II</cite> of this Charter.</text>
+        </para>
+        <annotations>
+          <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII" type="History"/>
+        </annotations>
+      </section>
+      <annotation app="2029-01-01" doc="City of Balt., Md., Res. 26-07" eff="2029-01-01" path="§1" target-path="VII" type="History"/>
     </container>
   </container>
   <container>

@@ -22,7 +22,7 @@
   <section>
     <prefix>Section</prefix>
     <num>1</num>
-    <codify:replace path="VII|§3" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§3" codified:citation="Article VII, § 3" codified:display="Amend">
+    <codify:replace path="VII|§3" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§3">
       <section>
         <prefix>§</prefix>
         <num>3</num>
@@ -39,34 +39,34 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="VII|§29|(a)" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§29|(a)" codified:citation="Article VII, § 29" codified:display="Amend">
+    <codify:replace path="VII|§29|(a)" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§29|(a)">
       <para>
         <num>(a)</num>
         <heading>Deputy; Other employees.</heading>
         <text>The Director shall appoint a Deputy Director pursuant to <cite doc="City of Baltimore, Md., Charter" path="VII|§29">this section</cite> and such employees as provided in the Ordinance of Estimates.</text>
       </para>
     </codify:replace>
-    <codify:remove path="VII|§32" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos" codified:citation="Article VII, § 27" codified:display="Remove"/>
-    <codify:remove path="VII|§33" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos" codified:citation="Article VII, § 27" codified:display="Remove"/>
-    <codify:remove path="VII|§34" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos" codified:citation="Article VII, § 27" codified:display="Remove"/>
-    <codify:recodify-section path="VII|§35" num-value="32" after="§31" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§32" codified:citation="Article VII, § 32" codified:display="Note"/>
-    <codify:recodify-section path="VII|§37" num-value="33" after="§32" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§33" codified:citation="Article VII, § 33" codified:display="Note"/>
-    <codify:recodify-section path="VII|§41" num-value="34" after="§33" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§34" codified:citation="Article VII, § 34" codified:display="Note"/>
-    <codify:recodify-section path="VII|§42" num-value="35" after="§34" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§35" codified:citation="Article VII, § 35" codified:display="Note"/>
-    <codify:remove path="VII|§36" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos" codified:citation="Article VII, § 27" codified:display="Remove"/>
-    <codify:remove path="VII|§37" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos" codified:citation="Article VII, § 27" codified:display="Remove"/>
-    <codify:remove path="VII|department-of-public-works|38to40" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos" codified:citation="Article VII, § 27" codified:display="Remove"/>
-    <codify:remove path="VII|§41" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos" codified:citation="Article VII, § 27" codified:display="Remove"/>
-    <codify:remove path="VII|§42" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos" codified:citation="Article VII, § 27" codified:display="Remove"/>
-    <codify:remove path="VII|department-of-public-works|43to46" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos" codified:citation="Article VII, § 27" codified:display="Remove"/>
-    <codify:insert path="VII|department-of-public-works" after="§35" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§36to46" codified:citation="Article VII, §§ 36 to 46" codified:display="New">
+    <codify:remove path="VII|§32" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos"/>
+    <codify:remove path="VII|§33" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos"/>
+    <codify:remove path="VII|§34" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos"/>
+    <codify:recodify-section path="VII|§35" num-value="32" after="§31" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§32"/>
+    <codify:recodify-section path="VII|§37" num-value="33" after="§32" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§33"/>
+    <codify:recodify-section path="VII|§41" num-value="34" after="§33" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§34"/>
+    <codify:recodify-section path="VII|§42" num-value="35" after="§34" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§35"/>
+    <codify:remove path="VII|§36" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos"/>
+    <codify:remove path="VII|§37" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos"/>
+    <codify:remove path="VII|department-of-public-works|38to40" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos"/>
+    <codify:remove path="VII|§41" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos"/>
+    <codify:remove path="VII|§42" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos"/>
+    <codify:remove path="VII|department-of-public-works|43to46" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§27|annos"/>
+    <codify:insert path="VII|department-of-public-works" after="§35" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§36to46">
       <section name="36to46">
         <prefix>§§</prefix>
         <num>36 to 46</num>
         <reason>Reserved</reason>
       </section>
     </codify:insert>
-    <codify:replace path="VII|§32" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§32" codified:citation="Article VII, § 32" codified:display="Amend">
+    <codify:replace path="VII|§32" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§32">
       <section>
         <prefix>§</prefix>
         <num>32</num>
@@ -74,7 +74,7 @@
         <text>The Department shall be responsible for cleaning the streets and for the collection, disposal and recycling of garbage, ashes, refuse, trash, and other waste matter, except as otherwise provided by law.</text>
       </section>
     </codify:replace>
-    <codify:insert path="VII" after="baltimore-city-police-department" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§148|annos" codified:citation="Article VII, § 148" codified:display="New">
+    <codify:insert path="VII" after="baltimore-city-police-department" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§148|annos">
       <container name="department-of-water-and-wastewater">
         <heading>Department of Water and Wastewater</heading>
         <section>
