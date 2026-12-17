@@ -21,63 +21,63 @@
   <section>
     <prefix>Section</prefix>
     <num>1</num>
-    <codify:replace path="1|§40-14|(e)|(17)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(18)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(17)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(18)">
       <num>(18)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(16)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(17)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(16)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(17)">
       <num>(17)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(15)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(16)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(15)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(16)">
       <num>(16)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(14)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(15)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(14)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(15)">
       <num>(15)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(13)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(14)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(13)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(14)">
       <num>(14)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(12)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(13)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(12)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(13)">
       <num>(13)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(11)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(12)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(11)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(12)">
       <num>(12)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(10)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(11)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(10)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(11)">
       <num>(11)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(9)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(10)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(9)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(10)">
       <num>(10)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(8)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(9)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(8)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(9)">
       <num>(9)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(7)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(8)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(7)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(8)">
       <num>(8)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(6)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(7)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(6)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(7)">
       <num>(7)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(5)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(6)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(5)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(6)">
       <num>(6)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(4)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(5)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(4)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(5)">
       <num>(5)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(3)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(4)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(3)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(4)">
       <num>(4)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(2)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(3)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(2)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(3)">
       <num>(3)</num>
     </codify:replace>
-    <codify:replace path="1|§40-14|(e)|(1)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(2)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:replace path="1|§40-14|(e)|(1)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(2)">
       <num>(2)</num>
     </codify:replace>
-    <codify:annotation path="1|§40-14" type="Editor's Notes" history="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14" codified:citation="Article 1, § 40-14" codified:display="Note">Ordinance 26-163 (effective May 18, 2027) renumbered paragraphs (1) through (16) of subsection (e) of this section to be paragraphs (2) through (17). But Ordinance 26-152 (effective November 22, 2026) had already added a new paragraph (4) {“Article 10.  Baltimore Harbor”} and renumbered former paragraphs (4) through (16) to be (5) through (17). To give effect to both ordinances, this edition renumbers paragraphs (1) through (17) to be paragraphs (2) through (18).</codify:annotation>
+    <codify:annotation path="1|§40-14" type="Editor's Notes" history="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14">Ordinance 26-163 (effective May 18, 2027) renumbered paragraphs (1) through (16) of subsection (e) of this section to be paragraphs (2) through (17). But Ordinance 26-152 (effective November 22, 2026) had already added a new paragraph (4) {“Article 10.  Baltimore Harbor”} and renumbered former paragraphs (4) through (16) to be (5) through (17). To give effect to both ordinances, this edition renumbers paragraphs (1) through (17) to be paragraphs (2) through (18).</codify:annotation>
   </section>
   <section>
     <prefix>Section</prefix>
     <num>2</num>
-    <codify:insert path="1|§40-14|(e)" before="(2)" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(1)" codified:citation="Article 1, § 40-14" codified:display="Amend">
+    <codify:insert path="1|§40-14|(e)" before="(2)" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(1)">
       <para>
         <num>(1)</num>
         <heading><cite doc="City of Baltimore, Md., Code" path="|1">Article 1</cite>.  Mayor, City Council, and Municipal Agencies</heading>
@@ -101,7 +101,7 @@
         </text>
       </para>
     </codify:insert>
-    <codify:replace path="1|§41-14|(1)" codified:doc="City of Baltimore, Md., Code" codified:path="1|§41-14|(1)" codified:citation="Article 1, § 41-14" codified:display="Amend">
+    <codify:replace path="1|§41-14|(1)" codified:doc="City of Baltimore, Md., Code" codified:path="1|§41-14|(1)">
       <para>
         <num>(1)</num>
         <heading><cite doc="City of Baltimore, Md., Code" path="|1">Article 1</cite>.  Mayor, City Council, and Municipal Agencies</heading>
@@ -143,7 +143,7 @@
         </text>
       </para>
     </codify:replace>
-    <codify:insert path="1" after="61" codified:doc="City of Baltimore, Md., Code" codified:path="1|§62-1|annos" codified:citation="Article 1, § 62-1" codified:display="New">
+    <codify:insert path="1" after="61" codified:doc="City of Baltimore, Md., Code" codified:path="1|§62-1|annos">
       <container>
         <prefix>Subtitle</prefix>
         <num>62</num>
