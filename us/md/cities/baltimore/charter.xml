@@ -7538,46 +7538,41 @@
         <heading>Veto; Return to Council.</heading>
         <para>
           <num>(1)</num>
-          <text>If the Mayor does not approve of an ordinance or resolution passed by the City Council, the Mayor shall return it with written objections to the City Council within three actual regular meetings, not more than one of which shall occur in any one calendar week, of the City Council after the delivery of the ordinance or resolution to the Mayor.</text>
+          <heading>In general.</heading>
+          <text>If the Mayor does not approve of an ordinance or resolution passed by the City Council, the Mayor shall return it with written objections to the City Council within 2 meetings, not more than one of which shall occur in any one calendar week, of the City Council after the delivery of the ordinance or resolution to the Mayor.</text>
+          <text>Under no circumstance shall the Mayor have fewer than 14 calendar days to return an ordinance or resolution to the City Council.</text>
         </para>
         <para>
           <num>(2)</num>
-          <text>On receipt, the Mayor’s objections shall be read promptly to the Council and entered on its Journal.  The Council may proceed to reconsider and vote on the ordinance or resolution:</text>
-          <para>
-            <num>(i)</num>
-            <text>after 5 calendar days from when the Mayor’s objections have been read to the Council; and</text>
-          </para>
-          <para>
-            <num>(ii)</num>
-            <text>either:</text>
-            <para>
-              <num>(A)</num>
-              <text>within 20 calendar days from when the Mayor’s objections have been read to the Council; or</text>
-            </para>
-            <para>
-              <num>(B)</num>
-              <text>if no regular meeting is held during that 20-day period, at the first regular meeting that is scheduled after that 20-day period.</text>
-            </para>
-          </para>
+          <heading>Exception for items of appropriation.</heading>
+          <text>Notwithstanding <cite path="IV|§5|(b)|(1)">paragraph (1) of this subsection</cite>, following approval by the City Council, if the Mayor does not approve the Ordinance of Estimates or an item of appropriation contained therein, the Mayor shall return it with written objections to the City Council within 4 calendar days after the delivery of the Ordinance of Estimates to the Mayor.</text>
         </para>
         <para>
           <num>(3)</num>
-          <text>Notwithstanding paragraph (2) of this subsection, no vetoed ordinance or resolution may be reconsidered by a City Council that has been newly-elected and sworn since the passage of the vetoed ordinance or resolution.</text>
+          <heading>Reconsideration by Council.</heading>
+          <text>On receipt, the Mayor’s objections shall be read promptly to the Council and entered on its Journal.  The Council may proceed to reconsider and vote on the ordinance or resolution at any time within 2 City Council meetings after receipt of the Mayor’s objections.</text>
+          <text>Under no circumstance shall the City Council have fewer than 14 calendar days to reconsider an ordinance or resolution returned to the City Council by the Mayor.</text>
         </para>
         <para>
           <num>(4)</num>
-          <text>If the ordinance or resolution, after reconsideration, is again passed by the City Council by a vote of two-thirds of its members, it becomes an ordinance or resolution of the City.  In these  cases, after the reconsideration, the votes on the question of the passage of the ordinance or resolution over the veto of the Mayor shall be determined by yeas and nays, and the names of the persons voting for and against passage of the ordinance or resolution over the veto of the Mayor shall be entered on the Journal of the City Council.</text>
+          <heading>New Council term.</heading>
+          <text>Notwithstanding <cite path="IV|§5|(b)|(3)">paragraph (3) of this subsection</cite>, no vetoed ordinance or resolution may be reconsidered by a City Council that has been newly-elected and sworn since the passage of the vetoed ordinance or resolution.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <heading>Pass on reconsideration.</heading>
+          <text>If the ordinance or resolution, after reconsideration, is again passed by the City Council by a vote of two-thirds of its members, it becomes an ordinance or resolution of the City.  In these cases, after the reconsideration, the votes on the question of the passage of the ordinance or resolution over the veto of the Mayor shall be determined by yeas and nays, and the names of the persons voting for and against passage of the ordinance or resolution over the veto of the Mayor shall be entered on the Journal of the City Council.</text>
         </para>
       </para>
       <para>
         <num>(c)</num>
         <heading>No action by Mayor.</heading>
-        <text>If an ordinance or resolution duly passed by the City Council shall not be returned by the Mayor to the City Council within three actual regular meetings, no more than one of which shall occur in any one calendar week, after it shall have been delivered to the Mayor, it shall become an ordinance or resolution of the City in the same manner as if the Mayor had approved it, unless the City Council by an adjournment sine die, or for a period exceeding one month, shall prevent its return, in which case it shall not be law.</text>
+        <text>If an ordinance or resolution duly passed by the City Council shall not be returned by the Mayor to the City Council within two meetings, no more than one of which shall occur in any one calendar week, after it shall have been delivered to the Mayor, it shall become an ordinance or resolution of the City in the same manner as if the Mayor had approved it, unless the City Council by an adjournment sine die, or for a period exceeding one month, shall prevent its return, in which case it shall not be law.</text>
       </para>
       <para>
         <num>(d)</num>
         <heading>Items of appropriation.</heading>
-        <text>If an ordinance or resolution duly passed by the City Council shall embrace different items of appropriation, the Mayor may approve the provisions thereof relating to one or more items of appropriation and disapprove the others, and in such case those the Mayor shall approve shall become effective and those which the Mayor shall not approve shall be reconsidered by the City Council, and shall become effective if again passed over the veto of the Mayor by the vote as above prescribed for the passage over the veto of the Mayor of entire ordinances or resolutions.  The procedures governing the Mayor’s veto of an item of appropriation and the Council’s reconsideration of that item shall be the same as those in <cite path="IV|§5">this section</cite> that govern the passage, veto, reconsideration and override of ordinances and resolutions.</text>
+        <text>If an ordinance or resolution duly passed by the City Council shall embrace different items of appropriation, the Mayor may approve the provisions thereof relating to one or more items of appropriation and disapprove the others, and in such case those the Mayor shall approve shall become effective and those which the Mayor shall not approve shall be reconsidered by the City Council, and shall become effective if again passed over the veto of the Mayor by the vote as above prescribed for the passage over the veto of the Mayor.</text>
       </para>
       <annotations>
         <annotation type="History">Res. 20-020 and Res. 20-21, ratified Nov. 3, 2020</annotation>
