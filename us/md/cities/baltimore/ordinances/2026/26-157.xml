@@ -21,7 +21,7 @@
   <section>
     <prefix>Section</prefix>
     <num>1</num>
-    <codify:replace path="1|§38-1" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-1" codified:citation="Article 1, § 38-1" codified:display="Amend">
+    <codify:replace path="1|§38-1" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-1">
       <section>
         <prefix>§</prefix>
         <num>38-1</num>
@@ -178,7 +178,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="1|§38-2" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-2" codified:citation="Article 1, § 38-2" codified:display="Amend">
+    <codify:replace path="1|§38-2" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-2">
       <section>
         <prefix>§</prefix>
         <num>38-2</num>
@@ -238,7 +238,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="1|§38-3" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-3" codified:citation="Article 1, § 38-3" codified:display="Amend">
+    <codify:replace path="1|§38-3" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-3">
       <section>
         <prefix>§</prefix>
         <num>38-3</num>
@@ -263,7 +263,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="1|§38-4" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-4" codified:citation="Article 1, § 38-4" codified:display="Amend">
+    <codify:replace path="1|§38-4" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-4">
       <section>
         <prefix>§</prefix>
         <num>38-4</num>
@@ -271,7 +271,7 @@
         <text>BCIT shall make a Baltimore City ID Card available to any resident of Baltimore City who can meet the requirements of the rules and regulations adopted pursuant to this subtitle for establishing their identity and residency, regardless of their race, color, creed, age, national origin, alienage or citizenship status, gender, sexual orientation, disability, marital status, partnership status, source of lawful income, housing status, status as a victim of domestic violence, status as a victim of sex offenses or stalking, or conviction or arrest record.</text>
       </section>
     </codify:replace>
-    <codify:replace path="1|§38-5" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-5" codified:citation="Article 1, § 38-5" codified:display="Amend">
+    <codify:replace path="1|§38-5" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-5">
       <section>
         <prefix>§</prefix>
         <num>38-5</num>
@@ -295,14 +295,14 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="1|§38-6" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-6" codified:citation="Article 1, § 38-6" codified:display="Amend">
+    <codify:replace path="1|§38-6" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-6">
       <section>
         <prefix>§</prefix>
         <num>38-6</num>
         <reason>Reserved</reason>
       </section>
     </codify:replace>
-    <codify:replace path="1|§38-7" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-7" codified:citation="Article 1, § 38-7" codified:display="Amend">
+    <codify:replace path="1|§38-7" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-7">
       <section>
         <prefix>§</prefix>
         <num>38-7</num>
@@ -322,7 +322,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="1|§38-8" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-8" codified:citation="Article 1, § 38-8" codified:display="Amend">
+    <codify:replace path="1|§38-8" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-8">
       <section>
         <prefix>§</prefix>
         <num>38-8</num>
@@ -448,7 +448,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="1|§38-10" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-10" codified:citation="Article 1, § 38-10" codified:display="Amend">
+    <codify:replace path="1|§38-10" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-10">
       <section>
         <prefix>§</prefix>
         <num>38-10</num>
@@ -477,7 +477,7 @@
         </para>
       </section>
     </codify:replace>
-    <codify:replace path="1|§38-11" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-11" codified:citation="Article 1, § 38-11" codified:display="Amend">
+    <codify:replace path="1|§38-11" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-11">
       <section>
         <prefix>§</prefix>
         <num>38-11</num>

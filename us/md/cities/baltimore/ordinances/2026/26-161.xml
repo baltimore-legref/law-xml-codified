@@ -21,14 +21,14 @@
   <section>
     <prefix>Section</prefix>
     <num>1</num>
-    <codify:replace path="32|§1-312|(x)" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="32|§1-312|(y)" codified:citation="Article 32, § 1-312" codified:display="Amend">
+    <codify:replace path="32|§1-312|(x)" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="32|§1-312|(y)">
       <para>
         <num>(y)</num>
         <heading>Roof deck.</heading>
         <text>“Roof deck” means a roofless outdoor platform that is constructed on the roof of a structure and connected to the roof by structural supports.</text>
       </para>
     </codify:replace>
-    <codify:replace path="32|§1-312|(w)" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="32|§1-312|(x)" codified:citation="Article 32, § 1-312" codified:display="Amend">
+    <codify:replace path="32|§1-312|(w)" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="32|§1-312|(x)">
       <para>
         <num>(x)</num>
         <heading>Right-of-way.</heading>
@@ -44,7 +44,7 @@
         </para>
       </para>
     </codify:replace>
-    <codify:replace path="32|§1-312|(v)" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="32|§1-312|(w)" codified:citation="Article 32, § 1-312" codified:display="Amend">
+    <codify:replace path="32|§1-312|(v)" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="32|§1-312|(w)">
       <para>
         <num>(w)</num>
         <heading>Retail: Small Box Establisment.</heading>
@@ -92,7 +92,7 @@
   <section>
     <prefix>Section</prefix>
     <num>2</num>
-    <codify:replace path="32|§1-312|(u)" codified:doc="City of Baltimore, Md., Code" codified:path="32|§1-312|(u)" codified:citation="Article 32, § 1-312" codified:display="Amend">
+    <codify:replace path="32|§1-312|(u)" codified:doc="City of Baltimore, Md., Code" codified:path="32|§1-312|(u)">
       <para>
         <num>(u)</num>
         <heading>Retail goods establishment.</heading>
@@ -121,7 +121,7 @@
         </para>
       </para>
     </codify:replace>
-    <codify:insert path="32|§1-312" after="(u)" codified:doc="City of Baltimore, Md., Code" codified:path="32|§1-312|(v)" codified:citation="Article 32, § 1-312" codified:display="Amend">
+    <codify:insert path="32|§1-312" after="(u)" codified:doc="City of Baltimore, Md., Code" codified:path="32|§1-312|(v)">
       <para>
         <num>(v)</num>
         <heading>Retail: Grocery Store.</heading>
@@ -144,7 +144,7 @@
         </para>
       </para>
     </codify:insert>
-    <codify:replace path="32|attachments|10-301" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|10-301|annos" codified:citation="Article 32" codified:display="Amend">
+    <codify:replace path="32|attachments|10-301" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|10-301|annos">
       <attachment>
         <prefix>Table</prefix>
         <num>10-301</num>
@@ -1326,7 +1326,7 @@
         </text>
       </attachment>
     </codify:replace>
-    <codify:replace path="32|attachments|10-401" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|10-401|annos" codified:citation="Article 32" codified:display="Amend">
+    <codify:replace path="32|attachments|10-401" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|10-401|annos">
       <attachment>
         <prefix>Table</prefix>
         <num>10-401</num>
@@ -1555,7 +1555,7 @@
         </text>
       </attachment>
     </codify:replace>
-    <codify:replace path="32|attachments|11-301" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|11-301|annos" codified:citation="Article 32" codified:display="Amend">
+    <codify:replace path="32|attachments|11-301" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|11-301|annos">
       <attachment>
         <prefix>Table</prefix>
         <num>11-301</num>
@@ -2671,7 +2671,7 @@
         </text>
       </attachment>
     </codify:replace>
-    <codify:replace path="32|attachments|12-301" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|12-301|annos" codified:citation="Article 32" codified:display="Amend">
+    <codify:replace path="32|attachments|12-301" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|12-301|annos">
       <attachment>
         <prefix>Table</prefix>
         <num>12-301</num>
@@ -2900,7 +2900,7 @@
         </text>
       </attachment>
     </codify:replace>
-    <codify:replace path="32|attachments|12-402" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|12-402|annos" codified:citation="Article 32" codified:display="Amend">
+    <codify:replace path="32|attachments|12-402" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|12-402|annos">
       <attachment>
         <prefix>Table</prefix>
         <num>12-402</num>
@@ -3321,7 +3321,7 @@
         </text>
       </attachment>
     </codify:replace>
-    <codify:replace path="32|attachments|12-501" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|12-501|annos" codified:citation="Article 32" codified:display="Amend">
+    <codify:replace path="32|attachments|12-501" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|12-501|annos">
       <attachment>
         <prefix>Table</prefix>
         <num>12-501</num>
@@ -3580,7 +3580,7 @@
         </text>
       </attachment>
     </codify:replace>
-    <codify:replace path="32|attachments|12-601" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|12-601|annos" codified:citation="Article 32" codified:display="Amend">
+    <codify:replace path="32|attachments|12-601" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|12-601|annos">
       <attachment>
         <prefix>Table</prefix>
         <num>12-601</num>
@@ -3775,7 +3775,7 @@
         </text>
       </attachment>
     </codify:replace>
-    <codify:replace path="32|attachments|12-1302" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|12-1302|annos" codified:citation="Article 32" codified:display="Amend">
+    <codify:replace path="32|attachments|12-1302" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|12-1302|annos">
       <attachment>
         <prefix>Table</prefix>
         <num>12-1302</num>
@@ -4758,7 +4758,7 @@
         </text>
       </attachment>
     </codify:replace>
-    <codify:replace path="32|attachments|16-705" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|16-705|annos" codified:citation="Article 32" codified:display="Amend">
+    <codify:replace path="32|attachments|16-705" codified:doc="City of Baltimore, Md., Code" codified:path="32|attachments|16-705|annos">
       <attachment>
         <prefix>Table</prefix>
         <num>16-705</num>
